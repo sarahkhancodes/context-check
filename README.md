@@ -66,7 +66,12 @@ against every prompt injection attack.
 
 ### Installation
 
-Clone this repository using its GitHub URL.
+Clone the repository:
+
+```bash
+git clone https://github.com/sarahkhancodes/context-check.git
+cd context-check
+```
 
 Open the cloned project in VS Code and use Git Bash
 on Windows.
